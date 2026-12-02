@@ -40,4 +40,5 @@ function cloudAt(x,y){for(let i=clouds.length-1;i>=0;i--){const c=clouds[i],r=c.
 
 addEventListener('pointermove',e=>{mouse.x=e.clientX;mouse.y=e.clientY});addEventListener('resize',cloudInit);cloudInit();
 let last=performance.now();(function f(t){requestAnimationFrame(f);if(document.hidden)return;const dt=Math.min(.05,(t-last)/1000);last=t;cloudFrame(dt)})(last);
+window.EVC={at:cloudAt,hot:x=>{hc=x}};
 })();
