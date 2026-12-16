@@ -464,3 +464,27 @@ h1:hover .care path,h1.foiling .care path{stroke-dashoffset:0;opacity:1}
 @keyframes xin{from{opacity:0;transform:translateY(8px)}}
 .steps li.on::before{scale:1}
 .xrail .on b{transform:scale(1.06)}
+
+/* v20: More menu, legal pages, consent, team of five, five-step footer */
+.more-b{position:relative;z-index:1;border:0;background:none;cursor:pointer;padding:9px 16px;border-radius:99px;font:500 15px Manrope,sans-serif;color:var(--ink2)}
+.more-b::after{content:"";display:inline-block;width:6px;height:6px;margin:0 0 3px 7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg}
+.more-b.here,.more-b[aria-expanded=true]{background:var(--deep);color:#fff}
+.more-m{position:absolute;right:12px;top:calc(100% + 8px);z-index:30;display:flex;flex-direction:column;gap:2px;padding:8px;min-width:250px;background:#FAFBF9;border:1px solid var(--ol);border-radius:18px;box-shadow:var(--hs)}
+.top .more-m a{position:static}.top .more-m a[aria-current]{background:var(--deep);color:#fff}
+.notice{padding:14px 16px;margin:0 0 6px;border-radius:14px;background:var(--g100);font-size:15px}.notice p{margin:0}
+.preview{font-size:14px;font-weight:700;color:var(--accd)}
+label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:500}label.consent input{margin-top:6px;flex:none}
+mark.tbc{background:#FBF0CF;color:var(--ink);padding:1px 6px;border-radius:6px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:16px}th,td{text-align:left;vertical-align:top;padding:11px 12px 11px 0;border-bottom:1px solid var(--ol)}
+.pg-legal h2{font-size:26px}
+.acc details>.tag{margin:0 4px 10px}
+.legal{display:flex;flex-wrap:wrap;gap:16px;width:100%}.legal a{color:inherit}
+@media(min-width:700px){#meet .team-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){#meet .team-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}}
+.stairs .step:nth-child(4){background:rgba(255,255,255,.34);color:inherit}
+.stairs .step:nth-child(5){min-height:410px;background:rgba(25,62,51,.84);color:#fff}
+.stairs .step:nth-child(5),.stairs .step:nth-child(5)>*{transition-delay:.48s}
+@media(min-width:861px){.stairs nav{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:860px){.stairs .step:nth-child(n){min-height:0;margin:0}}
+@media(max-width:700px){.more-b{padding:8px 4px;font-size:14px}}
+input[type=checkbox]{border-radius:3px;width:18px;height:18px;padding:0}

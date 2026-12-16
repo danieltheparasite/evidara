@@ -7,7 +7,7 @@ h.addEventListener('pointermove',aim);h.addEventListener('pointerdown',aim);
 ['pointerleave','pointercancel'].forEach(n=>h.addEventListener(n,()=>h.classList.remove('foiling')));
 /* the light on the three doors follows the pointer through site.js */
 
-const TX=['We are Evidara.','A clinical trials research company that cares about the data and, most importantly, about the people who make it possible.','A trial is a long run of ordinary days. A clinic visit, a diary entry, a question asked twice. We plan each one so that every person knows what is happening and why, can ask anything, and can stop whenever they choose.','Good evidence starts with care.'];
+const TX=['We are Evidara.','A clinical trials research company that cares about the data and, most importantly, about the people who make it possible.','A trial is a long run of ordinary days: a clinic visit, a diary entry, a question asked twice. We plan each trial so you know what to expect. You can ask questions at any time and stop taking part whenever you choose.','Good evidence starts with care.'];
 const L=document.getElementById('letter'),sheet=L.parentNode;
 let lines=[],total=1,shown=0,goal=0,raf=0,width=0;
 function build(){

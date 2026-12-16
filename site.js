@@ -36,7 +36,7 @@ document.body.insertAdjacentHTML('afterbegin',`<header class="top"><a class="bra
 
 document.querySelectorAll('[data-trial]').forEach(e=>e.textContent=T);
 /* forms */
-document.querySelectorAll('form[data-next]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();location.href=f.dataset.next+'?t='+encodeURIComponent(T)}));
+document.querySelectorAll('form[data-next]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const age=f.querySelector('[name=a]:checked');if(age&&age.parentNode.textContent.trim()==='No'){f.querySelector('#err').textContent='You need to be 18 or over to register here. Nothing has been sent or saved.';return}location.href=f.dataset.next+'?t='+encodeURIComponent(T)}));
 document.querySelectorAll('form[data-done]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('.btn');if(b)b.classList.add('busy');
  setTimeout(()=>{f.outerHTML='<div class="card done"><svg class="ok" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg><h3>Thank you</h3><p>'+f.dataset.done+'</p></div>'},RM?0:1100)}));
 /* sponsors widgets */
@@ -54,7 +54,7 @@ if(cal){const days=[],BZ=[1,2,5,8,9,12],d=new Date(),TM=['09:30','11:00','13:00'
  const grp=(id,set)=>{const bs=[...cal.querySelectorAll('#'+id+' button:not(:disabled)')];bs.forEach((b,i)=>b.onclick=()=>{bs.forEach(x=>x.classList.remove('on'));b.classList.add('on');set(i,b)})};grp('dd',(i,b)=>sd=[...cal.querySelectorAll('#dd button')].indexOf(b));grp('tt',i=>st=i);
  cal.querySelector('#go').onclick=()=>{const ph=cal.querySelector('#ph').value.trim();
   if(sd<0||st<0||ph.length<6){cal.querySelector('#err').textContent='Please choose a day, a time and enter your phone number.';return}
-  cal.innerHTML=`<div class="done"><svg class="ok" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg><h3>Your call request is in</h3><p>A recruiter will phone you on ${f(days[sd],{weekday:'long',day:'numeric',month:'long'})} at ${TM[st]} to talk about <b>${esc(T)}</b>.</p><a class="btn" href="patients.html">Back to patients</a></div>`}}
+  cal.innerHTML=`<div class="done"><svg class="ok" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg><h3>Preview complete</h3><p>Nothing has been sent or saved. On the live site, this would request a call on ${f(days[sd],{weekday:'long',day:'numeric',month:'long'})} at ${TM[st]} to talk about <b>${esc(T)}</b>.</p><a class="btn" href="${location.search.includes('m=1')?'sponsors.html':'patients.html'}">Back</a></div>`}}
 /* liquid glass tiles */
 document.querySelectorAll('.glass').forEach(g=>{
  g.addEventListener('pointermove',e=>{const r=g.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;g.style.setProperty('--mx',x*100+'%');g.style.setProperty('--my',y*100+'%');if(!RM){g.style.setProperty('--ry',(x-.5)*10+'deg');g.style.setProperty('--rx',(.5-y)*10+'deg')}});

@@ -26,7 +26,7 @@ radial-gradient(70vmax 40vmax at 50% 0,#D5EEE2,transparent 70%),radial-gradient(
  .bento,.lanes{grid-template-columns:1fr}.qs{columns:1}
  .rise{grid-template-columns:1fr}.rise li{min-height:0;width:calc(76% + var(--i)*6%);border-radius:6px 18px 18px 6px}
  .spy{grid-template-columns:minmax(0,1fr)}.spy>nav{flex-direction:row;z-index:5;overflow-x:auto;padding:6px;border-radius:99px;background:rgba(250,251,249,.95);border:1px solid var(--ol);scrollbar-width:none}
- .pg .team-grid{grid-template-columns:1fr 1fr!important;gap:10px}.pg .mcard{padding:9px;gap:9px}.pg .nm{font-size:16px}.pg .role{font-size:11px;padding:3px 7px}.pg .role:nth-child(n+3){display:none}
+ .pg .team-grid{grid-template-columns:1fr 1fr!important;gap:10px}.pg .mcard{padding:9px;gap:9px}.pg .nm{font-size:16px}.pg .role{font-size:11px;padding:3px 7px}.pg .role:nth-child(n+4){display:none}
 }
 @media(max-height:620px){.stack .tile{position:static}}
 @media(prefers-reduced-motion:reduce){.river div,.river i{flex-wrap:wrap;width:auto}.river i{display:none}}
