@@ -52,3 +52,23 @@ radial-gradient(70vmax 40vmax at 50% 0,#D5EEE2,transparent 70%),radial-gradient(
 @media(min-width:700px){.pg-team .nm{min-height:2.3em}}
 @media(max-width:700px){.pg-team .bento,.pg-team .bento.three,.pg-team .lanes{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.pg-team .nm{min-height:2.3em}}
 .pg-team #meet .team-grid{width:100%;left:0;transform:none}
+
+/* v22: one corner radius for every box, and a calm three-across team grid */
+.pg .bento>*,.pg .bento>:nth-child(n),.pg .report,.pg .run{border-radius:20px}
+.pg .quote,.pg .card,.pg .stat,.pg details{border-radius:20px}
+.pg .rise{align-items:stretch}.pg .rise li{min-height:0;border-radius:20px}
+.pg .path li{clip-path:none;border-radius:12px}
+.pg-team .tile,.pg-team .lane,.pg-team .mcard{border-radius:20px!important}
+.pg-team #meet .team-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pg-team .mcard{display:flex;flex-direction:column;align-items:stretch;text-align:left;padding:14px;gap:10px}
+.pg-team .shot{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center top}
+.pg-team .nm{min-height:0;font-size:20px;line-height:1.25}
+.pg-team .ttl{font-size:14px;line-height:1.5;color:var(--ink2);text-align:left}
+.pg-team .rd{margin-top:auto}
+@media(max-width:700px){.pg .rise li{width:auto}
+ .pg-team #meet .team-grid{gap:10px}.pg-team .mcard{padding:9px}.pg-team .nm{font-size:16px;min-height:2.5em}.pg-team .ttl{font-size:12px}}
+/* v23: equal-sized boxes on the pages under "More" */
+.pg-spec .bento,.pg-partners .bento,.pg-legal .bento,.pg-contact .bento{grid-auto-rows:1fr}
+.pg-spec .tile,.pg-partners .tile,.pg-legal .tile,.pg-contact .tile{margin:0;border-radius:20px}
+.pg-spec .bento>*,.pg-partners .bento>*,.pg-legal .bento>*{background:var(--card);border:1px solid var(--ol);border-top:5px solid #7FD3B2;border-radius:20px}
+.pg-spec .bento>:nth-child(n),.pg-partners .bento>:nth-child(n),.pg-legal .bento>:nth-child(n){background:var(--card);border-radius:20px}
